@@ -1,0 +1,5 @@
+SystemID,Purpose,Owner,ValidationStatus,BackupFrequency,LastAccessReview
+PV-SYS-01,Safety database,IT,Validated,Weekly,2026-05-20
+PV-SYS-02,Document management,Quality,Remediation open,Weekly,2026-02-28
+PV-SYS-03,Training records,IT,Remediation open,Weekly,2026-06-27
+PV-SYS-04,Signal analytics,Quality,Remediation open,Weekly,2026-05-05
