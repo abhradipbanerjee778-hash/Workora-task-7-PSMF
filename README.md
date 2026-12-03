@@ -41,11 +41,5 @@ pip install pandas
 python analysis/analyse_psmf_registers.py
 ```
 
-## GitHub upload
-1. Create a repository named `workora-psmf-task-7`.
-2. Extract the ZIP and upload all files and folders.
-3. Commit with message: `Add PSMF summary and supporting registers`.
-4. Use `docs/PSMF_Main_Body_Summary.pdf` as the primary submission proof.
-
 ## Disclaimer
 Synthetic educational exercise only. Not an actual PSMF, regulatory filing, or evidence of compliance. Verify all details and applicable current regulatory requirements before any real-world use.
